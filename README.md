@@ -1,4 +1,4 @@
-# AI-Based Network Intrusion Detection System
+# Network Intrusion Detection System
 
 End-to-end example that downloads the NSL-KDD dataset, preprocesses it, trains a baseline Random Forest classifier, and runs a lightweight real-time packet monitor that reuses the trained model.
 
